@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decentrathon 4.0 Team - Команда разработчиков</title>
+    <meta name="description" content="Команда Decentrathon 4.0 - Backend, Frontend и Marketing специалисты">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=Chakra+Petch:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/normalize.css">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="bg-layer layer-1"></div>
+        <div class="bg-layer layer-2"></div>
+        <div class="bg-layer layer-3"></div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <!-- Neural Network Lines -->
+        <div class="neural-network" id="neuralNetwork"></div>
+        <!-- Holographic Grid -->
+        <div class="holographic-grid"></div>
+    </div>
+
+    <!-- Glitch Text Effect -->
+    <div class="glitch-overlay" id="glitchOverlay"></div>
+
+    <!-- Audio Visualizer -->
+    <div class="audio-visualizer" id="audioVisualizer"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="/" class="nav-brand">
+                    <span class="brand-text">DECENTRATHON</span>
+                    <span class="brand-number">4.0</span>
+                    <span class="brand-team">TEAM</span>
+                </a>
+
+                <button class="nav-toggle" onclick="toggleMobileNav()">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link active">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#team" class="nav-link">Команда</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Проекты</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Навыки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-particles"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-text">WEB3 DEVELOPERS</span>
+                    <div class="badge-pulse"></div>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="title-line">DECENTRATHON</span>
+                    <span class="title-line number">4.0</span>
+                    <span class="title-line">TEAM</span>
+                </h1>
+
+                <div class="hero-subtitle">
+                    <span class="subtitle-text">Команда профессионалов в области</span>
+                    <div class="typing-text">
+                        <span class="typing-word">Backend</span>
+                        <span class="typing-word">Frontend</span>
+                        <span class="typing-word">Marketing</span>
+                        <span class="typing-word">Blockchain</span>
+                    </div>
+                </div>
+
+                <p class="hero-description">
+                    Создаем инновационные решения в сфере децентрализованных технологий
+                </p>
+
+                <div class="hero-stats">
+                    <div class="stat-item float">
+                        <h3 class="glow-text">3</h3>
+                        <p>Специалиста</p>
+                    </div>
+                    <div class="stat-item float" style="animation-delay: 0.5s;">
+                        <h3 class="glow-text">5+</h3>
+                        <p>Проектов</p>
+                    </div>
+                    <div class="stat-item float" style="animation-delay: 1s;">
+                        <h3 class="glow-text">2+</h3>
+                        <p>Года опыта</p>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#team" class="btn btn-primary btn-lg neon-btn">Познакомиться с командой</a>
+                    <a href="#contact" class="btn btn-outline btn-lg neon-btn">Связаться с нами</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наша команда</h2>
+                <p class="section-subtitle">Знакомьтесь с профессионалами, которые создают будущее</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-card hover-lift holographic">
+                    <div class="team-photo">
+                        <img src="assets/team/baqyt.jpg" alt="Baqyt Ilias" onerror="this.style.display='none'">
+                        <div class="team-placeholder">👨‍💻</div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="glow-text">Baqyt Ilias</h3>
+                        <p class="team-role">Backend Developer</p>
+                        <p class="team-description">Специалист по серверной разработке, API и базам данных. Опыт работы
+                            с Python, FastAPI, Node.js и блокчейн технологиями.</p>
+                        <div class="team-skills">
+                            <span class="skill-tag glow">Python</span>
+                            <span class="skill-tag glow">FastAPI</span>
+                            <span class="skill-tag glow">Node.js</span>
+                            <span class="skill-tag glow">PostgreSQL</span>
+                            <span class="skill-tag glow">Blockchain</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card hover-lift holographic">
+                    <div class="team-photo">
+                        <img src="assets/team/rakhymberdi.jpg" alt="Rakhymberdi Damin"
+                            onerror="this.style.display='none'">
+                        <div class="team-placeholder">👨‍💻</div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="glow-text">Rakhymberdi Damin</h3>
+                        <p class="team-role">Frontend Developer</p>
+                        <p class="team-description">Эксперт по пользовательским интерфейсам и клиентской разработке.
+                            Создает современные и отзывчивые веб-приложения.</p>
+                        <div class="team-skills">
+                            <span class="skill-tag glow">React</span>
+                            <span class="skill-tag glow">Vue.js</span>
+                            <span class="skill-tag glow">JavaScript</span>
+                            <span class="skill-tag glow">TypeScript</span>
+                            <span class="skill-tag glow">Web3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="team-card hover-lift holographic">
+                    <div class="team-photo">
+                        <img src="assets/team/zhumakhan.jpg" alt="Zhumakhan Ayauly" onerror="this.style.display='none'">
+                        <div class="team-placeholder">👩‍💼</div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="glow-text">Zhumakhan Ayauly</h3>
+                        <p class="team-role">Marketing Specialist</p>
+                        <p class="team-description">Специалист по маркетингу и продвижению проектов. Развивает бренды и
+                            создает стратегии роста в сфере Web3.</p>
+                        <div class="team-skills">
+                            <span class="skill-tag glow">Digital Marketing</span>
+                            <span class="skill-tag glow">SMM</span>
+                            <span class="skill-tag glow">Content Creation</span>
+                            <span class="skill-tag glow">Branding</span>
+                            <span class="skill-tag glow">Web3 Marketing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-secondary">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши проекты</h2>
+                <p class="section-subtitle">Инновационные решения в сфере децентрализованных технологий</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card hover-lift holographic">
+                    <div class="project-image">
+                        <div class="project-placeholder float">🚀</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="glow-text">DeFi Trading Platform</h3>
+                        <p>Децентрализованная платформа для торговли криптовалютами с автоматическим маркет-мейкером и
+                            низкими комиссиями.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag glow">Solidity</span>
+                            <span class="tech-tag glow">React</span>
+                            <span class="tech-tag glow">Web3.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline btn-sm neon-btn">Демо</a>
+                            <a href="#" class="btn btn-outline btn-sm neon-btn">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🎨</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>NFT Marketplace</h3>
+                        <p>Маркетплейс для создания, продажи и торговли NFT с поддержкой различных блокчейн сетей.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Ethereum</span>
+                            <span class="tech-tag">IPFS</span>
+                            <span class="tech-tag">Next.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline btn-sm">Демо</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">🔗</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Cross-Chain Bridge</h3>
+                        <p>Мост для передачи токенов между различными блокчейн сетями с минимальными комиссиями.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Polygon</span>
+                            <span class="tech-tag">BSC</span>
+                            <span class="tech-tag">Vue.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline btn-sm">Демо</a>
+                            <a href="#" class="btn btn-outline btn-sm">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наши навыки</h2>
+                <p class="section-subtitle">Технологии, которые мы используем для создания инновационных решений</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">FastAPI</span>
+                        <span class="skill-item">Django</span>
+                        <span class="skill-item">Node.js</span>
+                        <span class="skill-item">Express.js</span>
+                        <span class="skill-item">PostgreSQL</span>
+                        <span class="skill-item">MongoDB</span>
+                        <span class="skill-item">Redis</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">React</span>
+                        <span class="skill-item">Vue.js</span>
+                        <span class="skill-item">Angular</span>
+                        <span class="skill-item">TypeScript</span>
+                        <span class="skill-item">Next.js</span>
+                        <span class="skill-item">Nuxt.js</span>
+                        <span class="skill-item">Tailwind CSS</span>
+                        <span class="skill-item">Sass</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Blockchain & Web3</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Solidity</span>
+                        <span class="skill-item">Web3.js</span>
+                        <span class="skill-item">Ethers.js</span>
+                        <span class="skill-item">Hardhat</span>
+                        <span class="skill-item">Truffle</span>
+                        <span class="skill-item">Ethereum</span>
+                        <span class="skill-item">Polygon</span>
+                        <span class="skill-item">BSC</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Marketing & Design</h3>
+                    <div class="skills-list">
+                        <span class="skill-item">Digital Marketing</span>
+                        <span class="skill-item">Social Media</span>
+                        <span class="skill-item">Content Creation</span>
+                        <span class="skill-item">Branding</span>
+                        <span class="skill-item">Figma</span>
+                        <span class="skill-item">Adobe Creative Suite</span>
+                        <span class="skill-item">SEO</span>
+                        <span class="skill-item">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-accent"
+        style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="color: white;">Свяжитесь с нами</h2>
+                <p class="section-subtitle" style="color: white; opacity: 0.9;">Готовы обсудить ваш проект? Мы всегда
+                    открыты для новых возможностей</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p>team@decentrathon4.com</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>💼 LinkedIn</h3>
+                        <p>linkedin.com/company/decentrathon4</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>🐦 Twitter</h3>
+                        <p>@decentrathon4</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>📱 Telegram</h3>
+                        <p>@decentrathon4_team</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 class="form-title glow-text">Свяжитесь с нами</h3>
+                    <p class="form-subtitle">Готовы обсудить ваш проект? Мы всегда открыты для новых возможностей</p>
+
+                    <form id="contactForm" class="contact-form-wrapper">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Ваше имя</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Введите ваше имя"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="Введите ваш email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Тема</label>
+                            <input type="text" id="subject" name="subject" class="form-input"
+                                placeholder="Тема сообщения" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Сообщение</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="5"
+                                placeholder="Расскажите о вашем проекте..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-full neon-btn">
+                            <span>ОТПРАВИТЬ СООБЩЕНИЕ</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Decentrathon 4.0 Team</h3>
+                    <p>Команда профессионалов, создающих будущее децентрализованных технологий</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Команда</h3>
+                    <p>Baqyt Ilias - Backend</p>
+                    <p>Rakhymberdi Damin - Frontend</p>
+                    <p>Zhumakhan Ayauly - Marketing</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навыки</h3>
+                    <p>Backend Development</p>
+                    <p>Frontend Development</p>
+                    <p>Blockchain & Web3</p>
+                    <p>Digital Marketing</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>team@decentrathon4.com</p>
+                    <p>@decentrathon4_team</p>
+                    <p>linkedin.com/company/decentrathon4</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Decentrathon 4.0 Team. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/ui.js"></script>
+
+    <script>
+        // Custom cursor with advanced effects
+        const cursor = document.querySelector('.cursor');
+        const cursorFollower = document.querySelector('.cursor-follower');
+        let mouseX = 0, mouseY = 0;
+        let followerX = 0, followerY = 0;
+
+        document.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            cursor.style.left = mouseX + 'px';
+            cursor.style.top = mouseY + 'px';
+        });
+
+        // Smooth cursor follower
+        function animateCursor() {
+            followerX += (mouseX - followerX) * 0.1;
+            followerY += (mouseY - followerY) * 0.1;
+
+            cursorFollower.style.left = followerX + 'px';
+            cursorFollower.style.top = followerY + 'px';
+
+            requestAnimationFrame(animateCursor);
+        }
+        animateCursor();
+
+        // Advanced cursor hover effects
+        document.querySelectorAll('a, button, .team-card, .project-card').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(2)';
+                cursorFollower.style.transform = 'scale(1.5)';
+                cursor.style.background = 'radial-gradient(circle, var(--accent-secondary) 0%, transparent 70%)';
+            });
+
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+                cursorFollower.style.transform = 'scale(1)';
+                cursor.style.background = 'radial-gradient(circle, var(--accent-primary) 0%, transparent 70%)';
+            });
+        });
+
+        // Removed glitch effect - keeping it simple and clean
+
+        // Dynamic particle system
+        function createDynamicParticles() {
+            const heroParticles = document.querySelector('.hero-particles');
+
+            setInterval(() => {
+                const particle = document.createElement('div');
+                particle.style.position = 'absolute';
+                particle.style.width = Math.random() * 4 + 2 + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.background = `hsl(${Math.random() * 60 + 120}, 100%, 50%)`;
+                particle.style.borderRadius = '50%';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = '100%';
+                particle.style.pointerEvents = 'none';
+                particle.style.boxShadow = '0 0 10px currentColor';
+
+                heroParticles.appendChild(particle);
+
+                // Animate particle
+                let y = 100;
+                const animate = () => {
+                    y -= 2;
+                    particle.style.top = y + '%';
+                    particle.style.opacity = (100 - y) / 100;
+
+                    if (y > -10) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        particle.remove();
+                    }
+                };
+                animate();
+            }, 200);
+        }
+
+        // Typing effect for hero subtitle
+        function initTypingEffect() {
+            const typingWords = document.querySelectorAll('.typing-word');
+            let currentWord = 0;
+
+            setInterval(() => {
+                typingWords.forEach((word, index) => {
+                    word.style.opacity = index === currentWord ? '1' : '0';
+                    word.style.transform = index === currentWord ? 'translateY(0)' : 'translateY(-20px)';
+                });
+
+                currentWord = (currentWord + 1) % typingWords.length;
+            }, 2000);
+        }
+
+        // Mobile navigation toggle
+        function toggleMobileNav() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Enhanced Contact form handling
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Get form data
+                const formData = new FormData(this);
+                const name = formData.get('name');
+                const email = formData.get('email');
+                const subject = formData.get('subject');
+                const message = formData.get('message');
+
+                // Basic validation
+                if (!name || !email || !subject || !message) {
+                    showToast('Пожалуйста, заполните все поля формы', 'error');
+                    return;
+                }
+
+                // Email validation
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailRegex.test(email)) {
+                    showToast('Пожалуйста, введите корректный email адрес', 'error');
+                    return;
+                }
+
+                // Show loading state
+                const submitBtn = this.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<span>ОТПРАВЛЯЕМ...</span>';
+                submitBtn.disabled = true;
+
+                // Simulate sending (replace with actual API call)
+                setTimeout(() => {
+                    showToast('Сообщение отправлено! Мы свяжемся с вами в ближайшее время.', 'success');
+                    this.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 2000);
+            });
+
+            // Add focus effects to form inputs
+            const formInputs = contactForm.querySelectorAll('.form-input, .form-textarea');
+            formInputs.forEach(input => {
+                input.addEventListener('focus', function () {
+                    this.parentElement.classList.add('focused');
+                });
+
+                input.addEventListener('blur', function () {
+                    this.parentElement.classList.remove('focused');
+                });
+            });
+        }
+
+        // Toast notification function
+        function showToast(message, type = 'info') {
+            const toast = document.createElement('div');
+            toast.className = `toast toast-${type}`;
+            toast.innerHTML = `
+                <div class="toast-content">
+                    <span class="toast-icon">${type === 'success' ? '✅' : type === 'error' ? '❌' : 'ℹ️'}</span>
+                    <span class="toast-message">${message}</span>
+                </div>
+            `;
+
+            // Add toast styles
+            toast.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: ${type === 'success' ? 'linear-gradient(45deg, #00ff88, #00d4ff)' :
+                    type === 'error' ? 'linear-gradient(45deg, #ff006e, #ff4757)' :
+                        'linear-gradient(45deg, #3742fa, #2f3542)'};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 10px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+                z-index: 10000;
+                transform: translateX(100%);
+                transition: transform 0.3s ease;
+                backdrop-filter: blur(20px);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            `;
+
+            document.body.appendChild(toast);
+
+            // Animate in
+            setTimeout(() => {
+                toast.style.transform = 'translateX(0)';
+            }, 100);
+
+            // Remove after 5 seconds
+            setTimeout(() => {
+                toast.style.transform = 'translateX(100%)';
+                setTimeout(() => {
+                    document.body.removeChild(toast);
+                }, 300);
+            }, 5000);
+        }
+
+        // Advanced stats animation
+        function animateStats() {
+            const stats = document.querySelectorAll('.stat-item h3');
+            stats.forEach((stat, index) => {
+                const target = parseInt(stat.textContent);
+                let current = 0;
+                const increment = target / 100;
+
+                setTimeout(() => {
+                    const timer = setInterval(() => {
+                        current += increment;
+                        if (current >= target) {
+                            stat.textContent = target;
+                            clearInterval(timer);
+                        } else {
+                            stat.textContent = Math.floor(current);
+                        }
+                    }, 20);
+                }, index * 200);
+            });
+        }
+
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('hero-stats')) {
+                        animateStats();
+                    }
+                    entry.target.classList.add('animate-in');
+                }
+            });
+        });
+
+        document.querySelectorAll('.hero-stats, .team-card, .project-card').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Optimized Neural Network Effect
+        function createNeuralNetwork() {
+            const neuralNetwork = document.getElementById('neuralNetwork');
+            const nodes = [];
+            let animationId;
+
+            // Create nodes
+            for (let i = 0; i < 15; i++) {
+                const node = document.createElement('div');
+                node.style.position = 'absolute';
+                node.style.width = '3px';
+                node.style.height = '3px';
+                node.style.background = 'var(--accent-primary)';
+                node.style.borderRadius = '50%';
+                node.style.left = Math.random() * 100 + '%';
+                node.style.top = Math.random() * 100 + '%';
+                node.style.boxShadow = '0 0 8px var(--accent-primary)';
+                node.style.animation = 'neural-pulse 3s ease-in-out infinite';
+                node.style.animationDelay = Math.random() * 3 + 's';
+                neuralNetwork.appendChild(node);
+                nodes.push({
+                    element: node,
+                    x: parseFloat(node.style.left),
+                    y: parseFloat(node.style.top)
+                });
+            }
+
+            // Optimized connection creation
+            function createConnections() {
+                // Clear existing lines
+                const existingLines = neuralNetwork.querySelectorAll('.neural-line');
+                existingLines.forEach(line => line.remove());
+
+                // Create new connections (reduced frequency)
+                for (let i = 0; i < nodes.length; i++) {
+                    for (let j = i + 1; j < nodes.length; j++) {
+                        if (Math.random() < 0.05) { // Reduced from 0.1
+                            const line = document.createElement('div');
+                            line.className = 'neural-line';
+
+                            const node1 = nodes[i];
+                            const node2 = nodes[j];
+
+                            const length = Math.sqrt((node2.x - node1.x) ** 2 + (node2.y - node1.y) ** 2);
+                            const angle = Math.atan2(node2.y - node1.y, node2.x - node1.x) * 180 / Math.PI;
+
+                            line.style.width = length + '%';
+                            line.style.left = node1.x + '%';
+                            line.style.top = node1.y + '%';
+                            line.style.transform = `rotate(${angle}deg)`;
+                            line.style.transformOrigin = '0 0';
+
+                            neuralNetwork.appendChild(line);
+                        }
+                    }
+                }
+            }
+
+            // Use requestAnimationFrame for better performance
+            let lastTime = 0;
+            function animate(time) {
+                if (time - lastTime > 3000) { // Every 3 seconds
+                    createConnections();
+                    lastTime = time;
+                }
+                animationId = requestAnimationFrame(animate);
+            }
+            animationId = requestAnimationFrame(animate);
+        }
+
+        // Audio Visualizer Effect
+        function createAudioVisualizer() {
+            const visualizer = document.getElementById('audioVisualizer');
+
+            for (let i = 0; i < 10; i++) {
+                const bar = document.createElement('div');
+                bar.className = 'visualizer-bar';
+                visualizer.appendChild(bar);
+            }
+        }
+
+        // Optimized Particle System
+        function createEnhancedParticles() {
+            const heroParticles = document.querySelector('.hero-particles');
+            const particles = [];
+            const maxParticles = 20;
+
+            function createParticle() {
+                if (particles.length >= maxParticles) return;
+
+                const particle = document.createElement('div');
+                particle.style.position = 'absolute';
+                particle.style.width = Math.random() * 4 + 2 + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.background = `hsl(${Math.random() * 60 + 120}, 100%, 50%)`;
+                particle.style.borderRadius = '50%';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = '100%';
+                particle.style.pointerEvents = 'none';
+                particle.style.boxShadow = '0 0 10px currentColor';
+                particle.style.filter = 'blur(0.3px)';
+
+                heroParticles.appendChild(particle);
+
+                const particleData = {
+                    element: particle,
+                    y: 100,
+                    x: parseFloat(particle.style.left),
+                    vx: (Math.random() - 0.5) * 1.5,
+                    vy: -Math.random() * 2 - 0.5,
+                    life: 1
+                };
+
+                particles.push(particleData);
+            }
+
+            function animateParticles() {
+                particles.forEach((particle, index) => {
+                    particle.y += particle.vy;
+                    particle.x += particle.vx;
+                    particle.vy += 0.03; // gravity
+                    particle.life -= 0.01;
+
+                    particle.element.style.top = particle.y + '%';
+                    particle.element.style.left = particle.x + '%';
+                    particle.element.style.opacity = Math.max(0, particle.life);
+                    particle.element.style.transform = `scale(${Math.max(0, particle.life)})`;
+
+                    if (particle.y > -10 && particle.x > -10 && particle.x < 110 && particle.life > 0) {
+                        // Particle still alive
+                    } else {
+                        particle.element.remove();
+                        particles.splice(index, 1);
+                    }
+                });
+
+                requestAnimationFrame(animateParticles);
+            }
+
+            // Create particles less frequently
+            setInterval(createParticle, 300);
+            animateParticles();
+        }
+
+        // Performance optimization - disable heavy effects on mobile
+        const isMobile = window.innerWidth <= 768;
+
+        // Initialize all effects
+        if (!isMobile) {
+            createEnhancedParticles();
+            createNeuralNetwork();
+            createAudioVisualizer();
+        }
+
+        createDynamicParticles();
+        initTypingEffect();
+
+        // Add advanced hover effects to team cards
+        document.querySelectorAll('.team-card').forEach((card, index) => {
+            card.style.animationDelay = (index * 0.2) + 's';
+
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-20px) scale(1.02)';
+                card.style.boxShadow = '0 30px 60px rgba(0, 255, 136, 0.3)';
+            });
+
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0) scale(1)';
+                card.style.boxShadow = '0 10px 30px rgba(0, 255, 136, 0.1)';
+            });
+        });
+
+        // Add ripple effect to buttons
+        document.querySelectorAll('.btn').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(255, 255, 255, 0.3)';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.animation = 'ripple 0.6s linear';
+                ripple.style.pointerEvents = 'none';
+
+                this.appendChild(ripple);
+
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+
+        // Add CSS for ripple animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+    <style>
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .typing-text {
+            position: relative;
+            height: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 0.5rem;
+        }
+
+        .typing-word {
+            position: absolute;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: all 0.5s ease;
+        }
+
+        .hero-description {
+            font-size: 1.125rem;
+            margin-bottom: 3rem;
+            opacity: 0.8;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            margin: 0;
+            color: white;
+        }
+
+        .stat-item p {
+            margin: 0;
+            opacity: 0.8;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            background: var(--bg-primary);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .team-photo {
+            position: relative;
+            height: 250px;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .team-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-placeholder {
+            font-size: 4rem;
+            color: var(--accent-primary);
+        }
+
+        .team-info {
+            padding: 2rem;
+        }
+
+        .team-role {
+            color: var(--accent-primary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-description {
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .team-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-tag {
+            background: var(--bg-secondary);
+            color: var(--fg-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .project-card {
+            background: var(--bg-primary);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-image {
+            height: 200px;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .project-placeholder {
+            font-size: 3rem;
+        }
+
+        .project-content {
+            padding: 2rem;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+
+        .tech-tag {
+            background: var(--accent-primary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .skill-category h3 {
+            margin-bottom: 1rem;
+            color: var(--accent-primary);
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .skill-item {
+            background: var(--bg-secondary);
+            color: var(--fg-primary);
+            padding: 0.5rem 1rem;
+            border-radius: var(--radius-md);
+            font-size: 0.875rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .skill-item:hover {
+            background: var(--accent-primary);
+            color: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-item {
+            margin-bottom: 2rem;
+        }
+
+        .contact-item h3 {
+            margin-bottom: 0.5rem;
+            color: white;
+        }
+
+        .contact-item p {
+            margin: 0;
+            opacity: 0.9;
+        }
+
+        .contact-form .form-input,
+        .contact-form .form-textarea {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: white;
+        }
+
+        .contact-form .form-input::placeholder,
+        .contact-form .form-textarea::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .contact-form .form-input:focus,
+        .contact-form .form-textarea:focus {
+            border-color: white;
+            box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.1);
+        }
+
+        .animate-in {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Enhanced cyberpunk styles */
+        .hero {
+            background: linear-gradient(135deg,
+                    rgba(0, 212, 255, 0.1) 0%,
+                    rgba(255, 0, 110, 0.1) 50%,
+                    rgba(131, 56, 236, 0.1) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 80%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 0, 110, 0.1) 0%, transparent 50%);
+            animation: gradient-shift 8s ease infinite;
+        }
+
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+            border-radius: 2px;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        .team-card,
+        .project-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-card::before,
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary), var(--accent-tertiary));
+            border-radius: var(--radius-lg);
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .team-card:hover::before,
+        .project-card:hover::before {
+            opacity: 1;
+        }
+
+        .skill-tag,
+        .tech-tag {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-tag::before,
+        .tech-tag::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+
+        .skill-tag:hover::before,
+        .tech-tag:hover::before {
+            left: 100%;
+        }
+
+        .btn {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+
+        .btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .nav {
+            backdrop-filter: blur(20px);
+            background: rgba(10, 10, 10, 0.8);
+            border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        .nav-brand {
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 0.2rem;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: all 0.3s ease;
+        }
+
+        .nav-brand:hover {
+            color: var(--accent-primary);
+            text-shadow: 0 0 10px var(--accent-primary);
+        }
+
+        .brand-text {
+            color: var(--accent-primary);
+            text-shadow: 0 0 5px var(--accent-primary);
+            transition: all 0.3s ease;
+        }
+
+        .brand-number {
+            color: var(--accent-secondary);
+            text-shadow: 0 0 5px var(--accent-secondary);
+            transition: all 0.3s ease;
+        }
+
+        .brand-team {
+            color: var(--accent-tertiary);
+            text-shadow: 0 0 5px var(--accent-tertiary);
+            transition: all 0.3s ease;
+        }
+
+        .nav-brand:hover .brand-text {
+            text-shadow: 0 0 15px var(--accent-primary);
+        }
+
+        .nav-brand:hover .brand-number {
+            text-shadow: 0 0 15px var(--accent-secondary);
+        }
+
+        .nav-brand:hover .brand-team {
+            text-shadow: 0 0 15px var(--accent-tertiary);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .footer {
+            background: linear-gradient(135deg,
+                    rgba(0, 212, 255, 0.05) 0%,
+                    rgba(255, 0, 110, 0.05) 100%);
+            border-top: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, var(--accent-secondary), var(--accent-tertiary));
+        }
+
+        /* Simple clean title */
+        .hero-title .title-line {
+            display: block;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.1em;
+        }
+
+        .hero-title .title-line:not(.number) {
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+
+        .hero-title .title-line.number {
+            background: linear-gradient(45deg, var(--accent-secondary), var(--accent-tertiary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 20px rgba(255, 0, 110, 0.3);
+        }
+
+        /* Simple hover effect */
+        .hero-title:hover .title-line:not(.number) {
+            text-shadow: 0 0 30px rgba(0, 255, 136, 0.5);
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+
+        .hero-title:hover .title-line.number {
+            text-shadow: 0 0 30px rgba(255, 0, 110, 0.5);
+            transform: scale(1.02);
+            transition: all 0.3s ease;
+        }
+
+        .team-card {
+            animation: card-float 6s ease-in-out infinite;
+        }
+
+        .team-card:nth-child(2) {
+            animation-delay: 2s;
+        }
+
+        .team-card:nth-child(3) {
+            animation-delay: 4s;
+        }
+
+        @keyframes card-float {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-10px) rotate(1deg);
+            }
+        }
+
+        .skill-tag {
+            animation: skill-pulse 2s ease-in-out infinite;
+        }
+
+        .skill-tag:nth-child(odd) {
+            animation-delay: 0.5s;
+        }
+
+        .skill-tag:nth-child(even) {
+            animation-delay: 1s;
+        }
+
+        @keyframes skill-pulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 5px rgba(0, 255, 136, 0.3);
+            }
+
+            50% {
+                box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+            }
+        }
+
+        .btn {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 0.6s ease;
+        }
+
+        .btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        .nav {
+            animation: nav-glow 4s ease-in-out infinite;
+        }
+
+        @keyframes nav-glow {
+
+            0%,
+            100% {
+                box-shadow: 0 2px 20px rgba(0, 255, 136, 0.1);
+            }
+
+            50% {
+                box-shadow: 0 2px 30px rgba(0, 255, 136, 0.3);
+            }
+        }
+
+        .hero-badge {
+            animation: badge-float 3s ease-in-out infinite;
+        }
+
+        @keyframes badge-float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .stat-item {
+            animation: stat-bounce 2s ease-in-out infinite;
+        }
+
+        .stat-item:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+
+        .stat-item:nth-child(3) {
+            animation-delay: 1s;
+        }
+
+        @keyframes stat-bounce {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-secondary);
+            border-radius: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            border-radius: 6px;
+            border: 2px solid var(--bg-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, var(--accent-secondary), var(--accent-tertiary));
+        }
+
+        /* Selection styling */
+        ::selection {
+            background: var(--accent-primary);
+            color: var(--bg-primary);
+        }
+
+        ::-moz-selection {
+            background: var(--accent-primary);
+            color: var(--bg-primary);
+        }
+
+        /* Removed duplicate word effects for better performance */
+
+        .team-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(from 0deg, transparent, var(--accent-primary), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            animation: card-rotate 4s linear infinite;
+        }
+
+        .team-card:hover::before {
+            opacity: 0.1;
+        }
+
+        @keyframes card-rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .skill-tag {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .skill-tag::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .skill-tag:hover::after {
+            left: 100%;
+        }
+
+        .btn {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: all 0.6s ease;
+        }
+
+        .btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+
+        /* Enhanced Glitch Effect */
+        .glitch {
+            position: relative;
+        }
+
+        .glitch::before,
+        .glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glitch::before {
+            animation: none;
+            z-index: -1;
+            filter: blur(0.5px);
+        }
+
+        .glitch::after {
+            animation: none;
+            z-index: -2;
+            filter: blur(1px);
+        }
+
+        /* Removed aggressive glitch animations for better performance */
+
+        @media (max-width: 768px) {
+            .hero-stats {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .stat-item h3 {
+                font-size: 3rem;
+            }
+
+            .hero-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .cursor,
+            .cursor-follower {
+                display: none;
+            }
+
+            * {
+                cursor: auto;
+            }
+
+            .hero-title {
+                font-size: clamp(2rem, 6vw, 4rem);
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .audio-visualizer {
+                display: none;
+            }
+
+            /* Disable glitch effects on mobile */
+            .glitch {
+                display: none;
+            }
+
+            .hero-title .word {
+                animation: none;
+                text-shadow: 0 0 10px var(--accent-primary);
+            }
+        }
+
+        /* Contact Form Styles */
+        .contact-form {
+            background: linear-gradient(135deg,
+                    rgba(0, 212, 255, 0.05) 0%,
+                    rgba(255, 0, 110, 0.05) 100%);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 20px;
+            padding: 2rem;
+            backdrop-filter: blur(20px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg,
+                    transparent,
+                    var(--accent-primary),
+                    var(--accent-secondary),
+                    transparent);
+            animation: form-glow 3s ease-in-out infinite;
+        }
+
+        @keyframes form-glow {
+
+            0%,
+            100% {
+                opacity: 0.3;
+            }
+
+            50% {
+                opacity: 1;
+            }
+        }
+
+        .form-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            text-align: center;
+            background: linear-gradient(45deg, var(--accent-primary), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .form-subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .contact-form-wrapper {
+            position: relative;
+            z-index: 2;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--accent-primary);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid rgba(0, 212, 255, 0.2);
+            border-radius: 10px;
+            background: rgba(10, 10, 10, 0.8);
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .form-input::placeholder,
+        .form-textarea::placeholder {
+            color: var(--text-secondary);
+            opacity: 0.7;
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .w-full {
+            width: 100%;
+        }
+
+        .form-group.focused .form-label {
+            color: var(--accent-secondary);
+            transform: translateY(-2px);
+        }
+
+        .form-group.focused .form-input,
+        .form-group.focused .form-textarea {
+            border-color: var(--accent-secondary);
+            box-shadow: 0 0 25px rgba(255, 0, 110, 0.3);
+        }
+
+        .toast-content {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .toast-icon {
+            font-size: 1.2rem;
+        }
+
+        .toast-message {
+            font-weight: 500;
+        }
+    </style>
+</body>
+
+</html>

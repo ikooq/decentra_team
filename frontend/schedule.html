@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание - Decentrathon 4.0</title>
+    <meta name="description" content="Расписание событий Decentrathon 4.0">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/normalize.css">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="/" class="nav-brand">Decentrathon 4.0</a>
+
+                <button class="nav-toggle" onclick="toggleMobileNav()">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/about.html" class="nav-link">О хакатоне</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/schedule.html" class="nav-link active">Расписание</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/tracks.html" class="nav-link">Треки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/team.html" class="nav-link">Команда</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/blog.html" class="nav-link">Блог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/faq.html" class="nav-link">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/contact.html" class="nav-link">Контакты</a>
+                    </li>
+
+                    <!-- Guest navigation -->
+                    <li class="nav-item" data-guest>
+                        <a href="/login.html" class="nav-link">Войти</a>
+                    </li>
+                    <li class="nav-item" data-guest>
+                        <a href="/register.html" class="btn btn-primary">Присоединиться</a>
+                    </li>
+
+                    <!-- Authenticated navigation -->
+                    <li class="nav-item" data-auth>
+                        <a href="/dashboard.html" class="nav-link">Личный кабинет</a>
+                    </li>
+                    <li class="nav-item" data-auth>
+                        <a href="#" class="nav-link" onclick="logout()">Выйти</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h1>Расписание событий</h1>
+                    <p>Программа Decentrathon 4.0 - 48 часов интенсивной разработки</p>
+                </div>
+
+                <div id="schedule-content">
+                    <div class="text-center">
+                        <div class="spinner"></div>
+                        <p>Загрузка расписания...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Decentrathon 4.0</h3>
+                    <p>Создавайте будущее децентрализованных технологий вместе с нами</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <p><a href="/about.html">О хакатоне</a></p>
+                    <p><a href="/schedule.html">Расписание</a></p>
+                    <p><a href="/tracks.html">Треки</a></p>
+                    <p><a href="/team.html">Команда</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Участие</h3>
+                    <p><a href="/register.html">Регистрация</a></p>
+                    <p><a href="/login.html">Вход</a></p>
+                    <p><a href="/faq.html">FAQ</a></p>
+                    <p><a href="/contact.html">Контакты</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Email: info@decentrathon.com</p>
+                    <p>Telegram: @decentrathon</p>
+                    <p>Twitter: @decentrathon</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Decentrathon 4.0. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/api.js"></script>
+
+    <script>
+        // Mobile navigation toggle
+        function toggleMobileNav() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Load schedule
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const events = await scheduleAPI.getEvents();
+                const container = document.getElementById('schedule-content');
+
+                if (events.length > 0) {
+                    // Group events by day
+                    const eventsByDay = {};
+                    events.forEach(event => {
+                        const date = new Date(event.starts_at).toDateString();
+                        if (!eventsByDay[date]) {
+                            eventsByDay[date] = [];
+                        }
+                        eventsByDay[date].push(event);
+                    });
+
+                    container.innerHTML = Object.keys(eventsByDay).map(date => {
+                        const dayEvents = eventsByDay[date];
+                        return `
+                            <div class="schedule-day mb-8">
+                                <h2 class="text-center mb-6">${new Date(date).toLocaleDateString('ru-RU', {
+                            weekday: 'long',
+                            year: 'numeric',
+                            month: 'long',
+                            day: 'numeric'
+                        })}</h2>
+                                <div class="grid grid-cols-1">
+                                    ${dayEvents.map(event => `
+                                        <div class="card mb-4">
+                                            <div class="card-body">
+                                                <div class="flex items-center justify-between">
+                                                    <div>
+                                                        <h3>${event.title}</h3>
+                                                        <p class="text-muted">${event.description || ''}</p>
+                                                        <p><strong>Время:</strong> ${new Date(event.starts_at).toLocaleTimeString('ru-RU', {
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        })} - ${new Date(event.ends_at).toLocaleTimeString('ru-RU', {
+                            hour: '2-digit',
+                            minute: '2-digit'
+                        })}</p>
+                                                        ${event.location ? `<p><strong>Место:</strong> ${event.location}</p>` : ''}
+                                                        ${event.track ? `<p><strong>Трек:</strong> ${event.track}</p>` : ''}
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
+                } else {
+                    container.innerHTML = `
+                        <div class="text-center">
+                            <h3>Расписание пока не опубликовано</h3>
+                            <p>Следите за обновлениями</p>
+                        </div>
+                    `;
+                }
+
+            } catch (error) {
+                console.error('Failed to load schedule:', error);
+                document.getElementById('schedule-content').innerHTML = `
+                    <div class="text-center">
+                        <h3>Ошибка загрузки расписания</h3>
+                        <p>Попробуйте обновить страницу</p>
+                    </div>
+                `;
+            }
+        });
+    </script>
+</body>
+
+</html>

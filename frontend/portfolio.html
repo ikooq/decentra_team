@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио - Decentrathon 4.0 Team</title>
+    <meta name="description" content="Портфолио проектов команды Decentrathon 4.0 - Web3, DeFi, NFT и блокчейн решения">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/normalize.css">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="/" class="nav-brand">Decentrathon 4.0 Team</a>
+
+                <button class="nav-toggle" onclick="toggleMobileNav()">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/about.html" class="nav-link">О команде</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/portfolio.html" class="nav-link active">Портфолио</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/contact.html" class="nav-link">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Наши проекты</h1>
+                <p>Инновационные решения в сфере Web3, DeFi, NFT и блокчейн технологий</p>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="section">
+            <div class="container">
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="defi">DeFi</button>
+                    <button class="filter-btn" data-filter="nft">NFT</button>
+                    <button class="filter-btn" data-filter="web3">Web3</button>
+                    <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="section">
+            <div class="container">
+                <div class="projects-grid" id="projectsGrid">
+                    <!-- DeFi Projects -->
+                    <div class="project-card" data-category="defi">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">💱</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">DeFi</div>
+                            <h3>DeFiSwap Protocol</h3>
+                            <p>Децентрализованная биржа с автоматическим маркет-мейкером, поддерживающая множественные
+                                пулы ликвидности и низкие комиссии.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Solidity</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Web3.js</span>
+                                <span class="tech-tag">IPFS</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">$2M+</span>
+                                    <span class="stat-label">TVL</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">15K+</span>
+                                    <span class="stat-label">Пользователей</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">0.1%</span>
+                                    <span class="stat-label">Комиссия</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="defi">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">🏦</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">DeFi</div>
+                            <h3>Yield Farming Platform</h3>
+                            <p>Платформа для стейкинга и фарминга токенов с автоматической реинвестицией прибыли и
+                                мульти-чейн поддержкой.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Ethereum</span>
+                                <span class="tech-tag">Polygon</span>
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">The Graph</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">25%</span>
+                                    <span class="stat-label">APY</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">5</span>
+                                    <span class="stat-label">Сетей</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">50+</span>
+                                    <span class="stat-label">Пулов</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- NFT Projects -->
+                    <div class="project-card" data-category="nft">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">🎨</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">NFT</div>
+                            <h3>MetaArt Gallery</h3>
+                            <p>Виртуальная галерея для NFT искусства с VR поддержкой, где художники могут выставлять и
+                                продавать свои работы.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Three.js</span>
+                                <span class="tech-tag">WebXR</span>
+                                <span class="tech-tag">IPFS</span>
+                                <span class="tech-tag">OpenSea API</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">1K+</span>
+                                    <span class="stat-label">NFT</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">200+</span>
+                                    <span class="stat-label">Художников</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">VR</span>
+                                    <span class="stat-label">Поддержка</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="nft">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">🎮</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">NFT</div>
+                            <h3>GameFi NFT Collection</h3>
+                            <p>Коллекция игровых NFT с уникальными характеристиками, используемых в P2E игре с механикой
+                                сражений.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Unity</span>
+                                <span class="tech-tag">Web3.js</span>
+                                <span class="tech-tag">Chainlink VRF</span>
+                                <span class="tech-tag">Polygon</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">10K</span>
+                                    <span class="stat-label">NFT</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">100+</span>
+                                    <span class="stat-label">Трейтов</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">P2E</span>
+                                    <span class="stat-label">Игра</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web3 Projects -->
+                    <div class="project-card" data-category="web3">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">🌐</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">Web3</div>
+                            <h3>Decentralized Social Network</h3>
+                            <p>Социальная сеть на блокчейне с децентрализованным хранением контента и токеномикой для
+                                создателей контента.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">IPFS</span>
+                                <span class="tech-tag">Arweave</span>
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Ethereum</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">5K+</span>
+                                    <span class="stat-label">Пользователей</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">50K+</span>
+                                    <span class="stat-label">Постов</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">DAO</span>
+                                    <span class="stat-label">Управление</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="web3">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">🔗</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">Web3</div>
+                            <h3>Cross-Chain Bridge</h3>
+                            <p>Мост для передачи токенов между различными блокчейн сетями с минимальными комиссиями и
+                                быстрым подтверждением.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Polygon</span>
+                                <span class="tech-tag">BSC</span>
+                                <span class="tech-tag">Avalanche</span>
+                                <span class="tech-tag">Vue.js</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">$10M+</span>
+                                    <span class="stat-label">Объем</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">5</span>
+                                    <span class="stat-label">Сетей</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">2 мин</span>
+                                    <span class="stat-label">Время</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blockchain Projects -->
+                    <div class="project-card" data-category="blockchain">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">⛓️</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">Blockchain</div>
+                            <h3>Smart Contract Audit Tool</h3>
+                            <p>Автоматизированный инструмент для аудита смарт-контрактов с машинным обучением для
+                                выявления уязвимостей.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">ML</span>
+                                <span class="tech-tag">Solidity</span>
+                                <span class="tech-tag">Docker</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">95%</span>
+                                    <span class="stat-label">Точность</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">500+</span>
+                                    <span class="stat-label">Контрактов</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">50+</span>
+                                    <span class="stat-label">Уязвимостей</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="blockchain">
+                        <div class="project-image">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link">Демо</a>
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <div class="project-placeholder">📊</div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-category">Blockchain</div>
+                            <h3>Blockchain Analytics Dashboard</h3>
+                            <p>Дашборд для анализа блокчейн данных в реальном времени с визуализацией транзакций и
+                                статистики.</p>
+
+                            <div class="project-tech">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">D3.js</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-number">1M+</span>
+                                    <span class="stat-label">Транзакций</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">Real-time</span>
+                                    <span class="stat-label">Обновления</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-number">10+</span>
+                                    <span class="stat-label">Сетей</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section bg-accent"
+            style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)); color: white;">
+            <div class="container text-center">
+                <h2 class="section-title" style="color: white;">Заинтересованы в наших проектах?</h2>
+                <p class="section-subtitle" style="color: white; opacity: 0.9;">Давайте обсудим, как мы можем помочь с
+                    вашим проектом</p>
+
+                <div class="flex gap-4 justify-center" style="flex-wrap: wrap; margin-top: 2rem;">
+                    <a href="/contact.html" class="btn btn-primary btn-lg"
+                        style="background: white; color: var(--accent-primary);">Обсудить проект</a>
+                    <a href="/about.html" class="btn btn-outline btn-lg" style="border-color: white; color: white;">О
+                        команде</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Decentrathon 4.0 Team</h3>
+                    <p>Команда профессионалов, создающих будущее децентрализованных технологий</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Команда</h3>
+                    <p>Baqyt Ilias - Backend</p>
+                    <p>Rakhymberdi Damin - Frontend</p>
+                    <p>Zhumakhan Ayauly - Marketing</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навыки</h3>
+                    <p>Backend Development</p>
+                    <p>Frontend Development</p>
+                    <p>Blockchain & Web3</p>
+                    <p>Digital Marketing</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>team@decentrathon4.com</p>
+                    <p>@decentrathon4_team</p>
+                    <p>linkedin.com/company/decentrathon4</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Decentrathon 4.0 Team. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/ui.js"></script>
+
+    <script>
+        // Mobile navigation toggle
+        function toggleMobileNav() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Project filtering
+        document.addEventListener('DOMContentLoaded', function () {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    // Remove active class from all buttons
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const filter = this.getAttribute('data-filter');
+
+                    projectCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeInUp 0.5s ease forwards';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <style>
+        .filter-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 1.5rem;
+            border: 2px solid var(--accent-primary);
+            background: transparent;
+            color: var(--accent-primary);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--accent-primary);
+            color: white;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--bg-primary);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .project-image {
+            position: relative;
+            height: 200px;
+            background: var(--bg-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .project-placeholder {
+            font-size: 3rem;
+            color: var(--accent-primary);
+        }
+
+        .project-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .project-card:hover .project-overlay {
+            opacity: 1;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .project-link {
+            padding: 0.5rem 1rem;
+            background: var(--accent-primary);
+            color: white;
+            text-decoration: none;
+            border-radius: var(--radius-sm);
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: var(--accent-secondary);
+        }
+
+        .project-content {
+            padding: 2rem;
+        }
+
+        .project-category {
+            display: inline-block;
+            background: var(--accent-primary);
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .project-content h3 {
+            margin-bottom: 1rem;
+            color: var(--fg-primary);
+        }
+
+        .project-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            color: var(--fg-secondary);
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .tech-tag {
+            background: var(--bg-secondary);
+            color: var(--fg-primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+
+        .project-stats {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            display: block;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent-primary);
+        }
+
+        .stat-label {
+            font-size: 0.875rem;
+            color: var(--fg-muted);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .filter-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .project-stats {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</body>
+
+</html>

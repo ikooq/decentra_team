@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подача заявки - Decentrathon 4.0</title>
+    <meta name="description" content="Подайте заявку на участие в Decentrathon 4.0">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/normalize.css">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="/" class="nav-brand">Decentrathon 4.0</a>
+
+                <button class="nav-toggle" onclick="toggleMobileNav()">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/about.html" class="nav-link">О хакатоне</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/schedule.html" class="nav-link">Расписание</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/tracks.html" class="nav-link">Треки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/team.html" class="nav-link">Команда</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/blog.html" class="nav-link">Блог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/faq.html" class="nav-link">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/contact.html" class="nav-link">Контакты</a>
+                    </li>
+
+                    <!-- Guest navigation -->
+                    <li class="nav-item" data-guest>
+                        <a href="/login.html" class="nav-link">Войти</a>
+                    </li>
+                    <li class="nav-item" data-guest>
+                        <a href="/register.html" class="btn btn-primary">Присоединиться</a>
+                    </li>
+
+                    <!-- Authenticated navigation -->
+                    <li class="nav-item" data-auth>
+                        <a href="/dashboard.html" class="nav-link">Личный кабинет</a>
+                    </li>
+                    <li class="nav-item" data-auth>
+                        <a href="#" class="nav-link" onclick="logout()">Выйти</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container-sm">
+                <div class="text-center mb-6">
+                    <h1>Подача заявки</h1>
+                    <p>Опишите ваш проект и приложите необходимые материалы</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <form id="submissionForm" enctype="multipart/form-data">
+                            <div class="form-group">
+                                <label for="title" class="form-label">Название проекта *</label>
+                                <input type="text" id="title" name="title" class="form-input" required
+                                    placeholder="Название вашего проекта">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="summary" class="form-label">Краткое описание *</label>
+                                <textarea id="summary" name="summary" class="form-textarea" rows="4" required
+                                    placeholder="Опишите суть вашего проекта, решаемую проблему и предлагаемое решение"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="repo_url" class="form-label">GitHub репозиторий</label>
+                                <input type="url" id="repo_url" name="repo_url" class="form-input"
+                                    placeholder="https://github.com/username/project">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="demo_url" class="form-label">Демо-ссылка</label>
+                                <input type="url" id="demo_url" name="demo_url" class="form-input"
+                                    placeholder="https://demo.example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="video_url" class="form-label">Видео-питч</label>
+                                <input type="url" id="video_url" name="video_url" class="form-input"
+                                    placeholder="https://youtube.com/watch?v=...">
+                                <small class="text-muted">Ссылка на видео презентацию проекта (YouTube, Vimeo и
+                                    т.д.)</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pdf_file" class="form-label">Презентация (PDF)</label>
+                                <input type="file" id="pdf_file" name="pdf_file" class="form-input" accept=".pdf">
+                                <div id="pdf-preview"></div>
+                                <small class="text-muted">Максимальный размер: 10MB</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="poster_file" class="form-label">Постер проекта</label>
+                                <input type="file" id="poster_file" name="poster_file" class="form-input"
+                                    accept="image/png,image/jpeg,image/jpg">
+                                <div id="poster-preview"></div>
+                                <small class="text-muted">PNG или JPG, максимальный размер: 10MB</small>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="flex items-center">
+                                    <input type="checkbox" required style="margin-right: 0.5rem;">
+                                    <span>Я подтверждаю, что проект создан мной и моей командой *</span>
+                                </label>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="flex items-center">
+                                    <input type="checkbox" required style="margin-right: 0.5rem;">
+                                    <span>Я согласен с правилами участия в хакатоне *</span>
+                                </label>
+                            </div>
+
+                            <div class="flex gap-4">
+                                <button type="submit" class="btn btn-primary">
+                                    Сохранить черновик
+                                </button>
+                                <button type="button" class="btn btn-outline" onclick="submitForReview()">
+                                    Подать на рассмотрение
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Decentrathon 4.0</h3>
+                    <p>Создавайте будущее децентрализованных технологий вместе с нами</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <p><a href="/about.html">О хакатоне</a></p>
+                    <p><a href="/schedule.html">Расписание</a></p>
+                    <p><a href="/tracks.html">Треки</a></p>
+                    <p><a href="/team.html">Команда</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Участие</h3>
+                    <p><a href="/register.html">Регистрация</a></p>
+                    <p><a href="/login.html">Вход</a></p>
+                    <p><a href="/faq.html">FAQ</a></p>
+                    <p><a href="/contact.html">Контакты</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Email: info@decentrathon.com</p>
+                    <p>Telegram: @decentrathon</p>
+                    <p>Twitter: @decentrathon</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Decentrathon 4.0. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/ui.js"></script>
+    <script type="module" src="js/forms.js"></script>
+    <script type="module" src="js/api.js"></script>
+
+    <script>
+        // Mobile navigation toggle
+        function toggleMobileNav() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        let currentSubmission = null;
+
+        // Load submission data if editing
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Check authentication
+            if (!isAuthenticated()) {
+                window.location.href = '/login.html';
+                return;
+            }
+
+            // Check if editing existing submission
+            const urlParams = new URLSearchParams(window.location.search);
+            const submissionId = urlParams.get('id');
+
+            if (submissionId) {
+                try {
+                    currentSubmission = await submissionsAPI.getSubmission(submissionId);
+                    populateForm(currentSubmission);
+                } catch (error) {
+                    console.error('Failed to load submission:', error);
+                    showToast('Ошибка загрузки заявки', 'error');
+                }
+            }
+
+            // Setup form validation
+            setupFormValidation('submissionForm');
+
+            // Setup file uploads
+            setupFileUpload('pdf_file', {
+                maxSize: 10 * 1024 * 1024,
+                allowedTypes: ['application/pdf'],
+                previewId: 'pdf-preview'
+            });
+
+            setupFileUpload('poster_file', {
+                maxSize: 10 * 1024 * 1024,
+                allowedTypes: ['image/png', 'image/jpeg', 'image/jpg'],
+                previewId: 'poster-preview'
+            });
+        });
+
+        // Populate form with existing data
+        function populateForm(submission) {
+            document.getElementById('title').value = submission.title || '';
+            document.getElementById('summary').value = submission.summary || '';
+            document.getElementById('repo_url').value = submission.repo_url || '';
+            document.getElementById('demo_url').value = submission.demo_url || '';
+            document.getElementById('video_url').value = submission.video_url || '';
+        }
+
+        // Setup form submission
+        setupFormSubmission('submissionForm', async (form) => {
+            const formData = getFormData(form);
+
+            try {
+                if (currentSubmission) {
+                    // Update existing submission
+                    await submissionsAPI.updateSubmission(currentSubmission.id, formData);
+                    showToast('Заявка обновлена!', 'success');
+                } else {
+                    // Create new submission
+                    const submission = await submissionsAPI.createSubmission(formData);
+                    currentSubmission = submission;
+                    showToast('Заявка создана!', 'success');
+                }
+
+                // Update URL to include submission ID
+                if (currentSubmission && !window.location.search.includes('id=')) {
+                    window.history.replaceState({}, '', `?id=${currentSubmission.id}`);
+                }
+
+            } catch (error) {
+                throw error;
+            }
+        });
+
+        // Submit for review
+        async function submitForReview() {
+            if (!currentSubmission) {
+                showToast('Сначала сохраните заявку', 'error');
+                return;
+            }
+
+            try {
+                await submissionsAPI.submitSubmission(currentSubmission.id);
+                showToast('Заявка подана на рассмотрение!', 'success');
+                setTimeout(() => {
+                    window.location.href = '/dashboard.html';
+                }, 2000);
+            } catch (error) {
+                showToast('Ошибка при подаче заявки', 'error');
+            }
+        }
+
+        // Make function available globally
+        window.submitForReview = submitForReview;
+    </script>
+</body>
+
+</html>

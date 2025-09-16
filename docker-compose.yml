@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/static_uploads:/app/static_uploads
+      - ./backend/.env:/app/.env
+    environment:
+      - DATABASE_URL=sqlite:///./decentrathon.db
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf
+      - ./frontend:/usr/share/nginx/html
+      - ./backend/static_uploads:/usr/share/nginx/html/static
+    depends_on:
+      - web
+    restart: unless-stopped
+

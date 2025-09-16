@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Decentrathon 4.0</title>
+    <meta name="description" content="Часто задаваемые вопросы о Decentrathon 4.0">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/normalize.css">
+    <link rel="stylesheet" href="assets/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="/" class="nav-brand">Decentrathon 4.0</a>
+
+                <button class="nav-toggle" onclick="toggleMobileNav()">
+                    ☰
+                </button>
+
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="/" class="nav-link">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/about.html" class="nav-link">О хакатоне</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/schedule.html" class="nav-link">Расписание</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/tracks.html" class="nav-link">Треки</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/team.html" class="nav-link">Команда</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/blog.html" class="nav-link">Блог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/faq.html" class="nav-link active">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/contact.html" class="nav-link">Контакты</a>
+                    </li>
+
+                    <!-- Guest navigation -->
+                    <li class="nav-item" data-guest>
+                        <a href="/login.html" class="nav-link">Войти</a>
+                    </li>
+                    <li class="nav-item" data-guest>
+                        <a href="/register.html" class="btn btn-primary">Присоединиться</a>
+                    </li>
+
+                    <!-- Authenticated navigation -->
+                    <li class="nav-item" data-auth>
+                        <a href="/dashboard.html" class="nav-link">Личный кабинет</a>
+                    </li>
+                    <li class="nav-item" data-auth>
+                        <a href="#" class="nav-link" onclick="logout()">Выйти</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <section class="section">
+            <div class="container-sm">
+                <div class="section-header">
+                    <h1>Часто задаваемые вопросы</h1>
+                    <p>Ответы на популярные вопросы о Decentrathon 4.0</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Что такое Decentrathon 4.0?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Decentrathon 4.0 — это крупнейший хакатон по блокчейну и децентрализованным технологиям,
+                                который объединяет разработчиков, дизайнеров, предпринимателей и энтузиастов для
+                                создания инновационных решений в области Web3, DeFi, NFT и других децентрализованных
+                                технологий.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Как принять участие в хакатоне?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Для участия в хакатоне необходимо:</p>
+                            <ol>
+                                <li>Зарегистрироваться на сайте</li>
+                                <li>Создать или присоединиться к команде (до 5 человек)</li>
+                                <li>Подать заявку на участие с описанием проекта</li>
+                                <li>Прийти на хакатон и начать разработку</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Какие требования к команде?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Команда может состоять из 1-5 человек. Рекомендуется иметь в команде:</p>
+                            <ul>
+                                <li>Разработчиков (frontend, backend, blockchain)</li>
+                                <li>Дизайнера UI/UX</li>
+                                <li>Бизнес-аналитика или продукт-менеджера</li>
+                            </ul>
+                            <p>Один участник может быть только в одной команде.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Какие технологии можно использовать?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Вы можете использовать любые технологии, подходящие для вашего проекта:</p>
+                            <ul>
+                                <li><strong>Blockchain:</strong> Ethereum, Polygon, BSC, Solana, Near, etc.</li>
+                                <li><strong>Frontend:</strong> React, Vue, Angular, vanilla JS, etc.</li>
+                                <li><strong>Backend:</strong> Node.js, Python, Go, Rust, etc.</li>
+                                <li><strong>Tools:</strong> Hardhat, Truffle, Remix, Web3.js, Ethers.js, etc.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Что входит в призовой фонд?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Общий призовой фонд составляет $50,000:</p>
+                            <ul>
+                                <li>1 место: $20,000</li>
+                                <li>2 место: $15,000</li>
+                                <li>3 место: $10,000</li>
+                                <li>Специальные номинации: $5,000</li>
+                            </ul>
+                            <p>Дополнительно победители получают возможность презентовать проект инвесторам и получить
+                                менторство от экспертов индустрии.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Можно ли участвовать удаленно?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Хакатон проводится в очном формате в Москве. Удаленное участие не предусмотрено, так как
+                                важной частью хакатона является живое общение, нетворкинг и менторские сессии.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Что нужно принести с собой?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Обязательно принесите:</p>
+                            <ul>
+                                <li>Ноутбук с зарядным устройством</li>
+                                <li>Документы для регистрации</li>
+                                <li>Хорошее настроение и желание творить!</li>
+                            </ul>
+                            <p>Мы предоставляем Wi-Fi, еду, напитки и рабочее место.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Как оцениваются проекты?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Проекты оцениваются по следующим критериям:</p>
+                            <ul>
+                                <li><strong>Инновационность (25%):</strong> Уникальность и новизна решения</li>
+                                <li><strong>Техническая реализация (25%):</strong> Качество кода и архитектуры</li>
+                                <li><strong>Практическая применимость (25%):</strong> Решение реальных проблем</li>
+                                <li><strong>Презентация (25%):</strong> Качество презентации и демо</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Можно ли изменить команду после регистрации?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, вы можете изменить состав команды до начала хакатона. Для этого обратитесь к
+                                организаторам или используйте функцию управления командой в личном кабинете.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h3>Есть ли ограничения по возрасту?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Участие в хакатоне возможно с 16 лет. Для участников младше 18 лет необходимо согласие
+                                родителей или законных представителей.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8">
+                    <h3>Не нашли ответ на свой вопрос?</h3>
+                    <p>Свяжитесь с нами, и мы обязательно поможем!</p>
+                    <a href="/contact.html" class="btn btn-primary">Связаться с нами</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Decentrathon 4.0</h3>
+                    <p>Создавайте будущее децентрализованных технологий вместе с нами</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <p><a href="/about.html">О хакатоне</a></p>
+                    <p><a href="/schedule.html">Расписание</a></p>
+                    <p><a href="/tracks.html">Треки</a></p>
+                    <p><a href="/team.html">Команда</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Участие</h3>
+                    <p><a href="/register.html">Регистрация</a></p>
+                    <p><a href="/login.html">Вход</a></p>
+                    <p><a href="/faq.html">FAQ</a></p>
+                    <p><a href="/contact.html">Контакты</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p>Email: info@decentrathon.com</p>
+                    <p>Telegram: @decentrathon</p>
+                    <p>Twitter: @decentrathon</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Decentrathon 4.0. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/ui.js"></script>
+
+    <script>
+        // Mobile navigation toggle
+        function toggleMobileNav() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // FAQ toggle
+        function toggleFAQ(element) {
+            const faqItem = element.parentNode;
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = element.querySelector('.faq-icon');
+
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                icon.textContent = '+';
+            } else {
+                answer.style.display = 'block';
+                icon.textContent = '-';
+            }
+        }
+    </script>
+
+    <style>
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            margin-bottom: 1rem;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            background: var(--bg-secondary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.2s ease;
+        }
+
+        .faq-question:hover {
+            background: var(--bg-tertiary);
+        }
+
+        .faq-question h3 {
+            margin: 0;
+            font-size: 1.125rem;
+        }
+
+        .faq-icon {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-primary);
+        }
+
+        .faq-answer {
+            padding: 1.5rem;
+            display: none;
+            background: var(--bg-primary);
+        }
+
+        .faq-answer p {
+            margin-bottom: 1rem;
+        }
+
+        .faq-answer ul,
+        .faq-answer ol {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+        }
+
+        .faq-answer li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</body>
+
+</html>
